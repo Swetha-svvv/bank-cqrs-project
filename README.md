@@ -54,7 +54,7 @@ The system ensures **auditability, scalability, and data integrity**, similar to
 ### 1. Clone Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/Swetha-svvv/bank-cqrs-project.git
 cd bank-cqrs
 ```
 
